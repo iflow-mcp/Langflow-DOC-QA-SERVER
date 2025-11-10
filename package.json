@@ -1,11 +1,10 @@
 {
-  "name": "doc-qa-server",
+  "name": "@iflow-mcp/langflow-doc-qa-server",
   "version": "0.1.0",
   "description": "A Model Context Protocol server",
-  "private": true,
   "type": "module",
   "bin": {
-    "doc-qa-server": "./build/index.js"
+    "langflow-doc-qa-server": "./build/index.js"
   },
   "files": [
     "build"
